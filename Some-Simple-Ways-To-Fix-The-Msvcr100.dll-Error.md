@@ -4,7 +4,7 @@ Please note that this specific tutorial does apply to every one of Windows versi
 
 By following this tutorial you'll be able to repair the MSVCR100.dll error as well as the MSVCR80.dll error message that is basically excellent in case it takes place at one moment.
 
-The first task in handling the problem is to recognise with what are you dealing with; After all you have to have knowledge of your operating system software architecture. Prior to starting it is great to know if you're working with a 32 or 64-bit type of microsoft windows since using the wrong software package will not fix the problem you have got.You can browse <a href="http://www.msvcr100dll.com/">msvcr100.dll.com</a> for more information on this system file.
+The first task in handling the problem is to recognise with what are you dealing with; After all you have to have knowledge of your operating system software architecture. Prior to starting it is great to know if you're working with a 32 or 64-bit type of microsoft windows since using the wrong software package will not fix the problem you have got. You can browse <a href="http://www.msvcr100dll.com/">msvcr100.dll.com</a> for more information on this system file.
 
 In case you are sure about which version you're running then proceed to a new step.
 
